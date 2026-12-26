@@ -1,0 +1,81 @@
+/* Sittella / Dive */
+:root {
+  --st-paper: #F5F0E5;
+  --st-ink: #1E211D;
+  --st-flare: #F8491C;
+  --st-porcelain: #FFFCF5;
+  --st-night: #141713;
+  --st-fern: #166048;
+  --st-mint: #8CDEB5;
+  --st-rust: #AA3215;
+  --st-apricot: #FF9069;
+  --st-berry: #A6292D;
+  --st-rose: #FF9181;
+  --st-ash: #5C6057;
+  --st-mist: #B6BBAE;
+  --st-line: #D5D0C4;
+  --st-shadow: #373D34;
+  --st-font-sans: Lato, system-ui, sans-serif;
+  --st-font-mono: "Noto Sans Mono", ui-monospace, monospace;
+  --st-display: 800 3.0rem/1.0833 var(--st-font-sans);
+  --st-display-spacing: -0.04em;
+  --st-heading: 800 1.875rem/1.2 var(--st-font-sans);
+  --st-heading-spacing: -0.03em;
+  --st-body: 400 1.0rem/1.5 var(--st-font-sans);
+  --st-body-spacing: 0em;
+  --st-label: 800 0.875rem/1.4286 var(--st-font-sans);
+  --st-label-spacing: 0em;
+  --st-code: 400 0.875rem/1.5714 var(--st-font-mono);
+  --st-code-spacing: 0em;
+  --st-space-4: 0.25rem;
+  --st-space-8: 0.5rem;
+  --st-space-12: 0.75rem;
+  --st-space-16: 1.0rem;
+  --st-space-24: 1.5rem;
+  --st-space-32: 2.0rem;
+  --st-space-48: 3.0rem;
+  --st-space-64: 4.0rem;
+  --st-space-96: 6.0rem;
+  --st-time-idle: 5600ms;
+  --st-time-thinking: 3200ms;
+  --st-time-searching: 2000ms;
+  --st-time-working: 1200ms;
+  --st-time-flock: 3600ms;
+  --st-time-completed: 1600ms;
+  --st-time-error: 1000ms;
+}
+:root, [data-sittella="light"] {
+  --st-ui-canvas: var(--st-paper);
+  --st-ui-text: var(--st-ink);
+  --st-ui-surface: var(--st-porcelain);
+  --st-ui-secondary: var(--st-ash);
+  --st-ui-accent: var(--st-rust);
+  --st-ui-positive: var(--st-fern);
+  --st-ui-negative: var(--st-berry);
+  --st-ui-divider: var(--st-line);
+  --st-ui-wing: var(--st-flare);
+}
+[data-sittella="dark"] {
+  --st-ui-canvas: var(--st-ink);
+  --st-ui-text: var(--st-paper);
+  --st-ui-surface: var(--st-night);
+  --st-ui-secondary: var(--st-mist);
+  --st-ui-accent: var(--st-apricot);
+  --st-ui-positive: var(--st-mint);
+  --st-ui-negative: var(--st-rose);
+  --st-ui-divider: var(--st-shadow);
+  --st-ui-wing: var(--st-flare);
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-sittella]) {
+  --st-ui-canvas: var(--st-ink);
+  --st-ui-text: var(--st-paper);
+  --st-ui-surface: var(--st-night);
+  --st-ui-secondary: var(--st-mist);
+  --st-ui-accent: var(--st-apricot);
+  --st-ui-positive: var(--st-mint);
+  --st-ui-negative: var(--st-rose);
+  --st-ui-divider: var(--st-shadow);
+  --st-ui-wing: var(--st-flare);
+}
+}

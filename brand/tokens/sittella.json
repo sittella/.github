@@ -1,0 +1,136 @@
+{
+  "name": "Sittella",
+  "mark": "Dive",
+  "palette": {
+    "paper": "#F5F0E5",
+    "ink": "#1E211D",
+    "flare": "#F8491C",
+    "porcelain": "#FFFCF5",
+    "night": "#141713",
+    "fern": "#166048",
+    "mint": "#8CDEB5",
+    "rust": "#AA3215",
+    "apricot": "#FF9069",
+    "berry": "#A6292D",
+    "rose": "#FF9181",
+    "ash": "#5C6057",
+    "mist": "#B6BBAE",
+    "line": "#D5D0C4",
+    "shadow": "#373D34"
+  },
+  "theme": {
+    "light": {
+      "canvas": "paper",
+      "text": "ink",
+      "surface": "porcelain",
+      "secondary": "ash",
+      "accent": "rust",
+      "positive": "fern",
+      "negative": "berry",
+      "divider": "line",
+      "wing": "flare"
+    },
+    "dark": {
+      "canvas": "ink",
+      "text": "paper",
+      "surface": "night",
+      "secondary": "mist",
+      "accent": "apricot",
+      "positive": "mint",
+      "negative": "rose",
+      "divider": "shadow",
+      "wing": "flare"
+    }
+  },
+  "font": {
+    "sans": "Lato, system-ui, sans-serif",
+    "mono": "\"Noto Sans Mono\", ui-monospace, monospace"
+  },
+  "type": {
+    "display": [
+      48,
+      52,
+      800,
+      -0.04
+    ],
+    "heading": [
+      30,
+      36,
+      800,
+      -0.03
+    ],
+    "body": [
+      16,
+      24,
+      400,
+      0
+    ],
+    "label": [
+      14,
+      20,
+      800,
+      0
+    ],
+    "code": [
+      14,
+      22,
+      400,
+      0
+    ]
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "motion": {
+    "idle": {
+      "ms": 5600,
+      "repetitions": "infinite",
+      "label": "Ready",
+      "still": "still"
+    },
+    "thinking": {
+      "ms": 3200,
+      "repetitions": "infinite",
+      "label": "Thinking",
+      "still": "still"
+    },
+    "searching": {
+      "ms": 2000,
+      "repetitions": "infinite",
+      "label": "Searching",
+      "still": "still"
+    },
+    "working": {
+      "ms": 1200,
+      "repetitions": "infinite",
+      "label": "Working",
+      "still": "still"
+    },
+    "flock": {
+      "ms": 3600,
+      "repetitions": "infinite",
+      "label": "Multiple agents",
+      "still": "still"
+    },
+    "completed": {
+      "ms": 1600,
+      "repetitions": 1,
+      "label": "Completed",
+      "still": "still"
+    },
+    "error": {
+      "ms": 1000,
+      "repetitions": 1,
+      "label": "Needs attention",
+      "still": "still"
+    }
+  }
+}
