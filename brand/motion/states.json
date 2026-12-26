@@ -1,0 +1,72 @@
+[
+  {
+    "id": "idle",
+    "name": "Idle",
+    "ms": 5600,
+    "style": "Loop",
+    "lead": "A blink between tasks.",
+    "desc": "The bird stays quiet between tasks. The wing rises slightly, then the eye closes once.",
+    "use": "Waiting for a request.",
+    "label": "Ready"
+  },
+  {
+    "id": "thinking",
+    "name": "Thinking",
+    "ms": 3200,
+    "style": "Loop",
+    "lead": "A tilt of the head.",
+    "desc": "The bird tips its beak up, holds the thought and looks again. Three dots mark the pause.",
+    "use": "Planning the next move.",
+    "label": "Thinking"
+  },
+  {
+    "id": "searching",
+    "name": "Searching",
+    "ms": 2000,
+    "style": "Loop",
+    "lead": "Two quick pecks.",
+    "desc": "Two quick pecks pick out a point below the beak. Give each search cycle a short rest.",
+    "use": "Searching the project for context.",
+    "label": "Searching"
+  },
+  {
+    "id": "working",
+    "name": "Working",
+    "ms": 1200,
+    "style": "Loop",
+    "lead": "A steady wingbeat.",
+    "desc": "One rising stroke and one falling stroke give the bird a gentle lift. No progress estimate is implied.",
+    "use": "Running a tool or applying a change.",
+    "label": "Working"
+  },
+  {
+    "id": "flock",
+    "name": "Multiple agents",
+    "ms": 3600,
+    "style": "Loop",
+    "lead": "One bird becomes three.",
+    "desc": "Three copies take separate paths, keep formation, then come back together.",
+    "use": "Splitting a task across agents.",
+    "label": "Multiple agents"
+  },
+  {
+    "id": "completed",
+    "name": "Completed",
+    "ms": 1600,
+    "style": "Once",
+    "lead": "A soft landing.",
+    "desc": "The bird settles onto a stroke that draws itself into a check. Keep the check visible until the next task.",
+    "use": "The task finished successfully.",
+    "label": "Completed"
+  },
+  {
+    "id": "error",
+    "name": "Error",
+    "ms": 1000,
+    "style": "Once",
+    "lead": "One shake, then stillness.",
+    "desc": "A small lateral shake ends beside an exclamation mark. Never repeat the shake or flash the screen.",
+    "use": "An action needs attention.",
+    "label": "Needs attention"
+  }
+]
