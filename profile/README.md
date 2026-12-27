@@ -9,9 +9,9 @@
 
 For a bug fix, one agent can trace the failing code while another writes a regression test. Each can work in a separate Git worktree. Project memory keeps decisions available for the next task.
 
-**Get started with [Refact](https://github.com/JegernOUTT/refact).** That’s where the code and releases live today. The command is still `refact`.
+**[Build Sittella from source](https://github.com/sittella/sittella#build-from-source).** Run `sittella` in a project folder and open the local URL it prints. Choose a local model or connect your own provider.
 
-[Install](https://github.com/JegernOUTT/refact#install) · [Releases](https://github.com/JegernOUTT/refact/releases) · [Report an issue](https://github.com/JegernOUTT/refact/issues) · [Contribute](https://github.com/JegernOUTT/refact/blob/main/CONTRIBUTING.md)
+[Source](https://github.com/sittella/sittella) · [Editor setup](https://github.com/sittella/sittella#connect-an-editor) · [Report an issue](https://github.com/sittella/sittella/issues) · [Contribute](https://github.com/sittella/sittella/blob/main/CONTRIBUTING.md)
 
 ### Why Sittella?
 
